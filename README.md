@@ -32,7 +32,7 @@ Külön: `uvicorn backend.main:app --reload`, `streamlit run frontend/app.py`.
 * Render Postgres 16 + Web Service. Build: `pip install -r requirements.txt`; Start: `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`; változók: `DATABASE\_URL` (internal), `ADMIN\_TOKEN`, `MAINTENANCE=0`, `PYTHON\_VERSION=3.12.8`.
 * Streamlit Community Cloud: `frontend/app.py`, secret: `BACKEND\_URL = "https://..."`.
 * Korlátok: az ingyenes backend elalszik (lassú első kérés), az ingyenes adatbázis 30 nap után lejár.
-* Linkek: *ide kerül*
+  
 
 ## Karbantartás (helyi gépen fut)
 
