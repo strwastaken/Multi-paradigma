@@ -47,7 +47,7 @@ Engedélyezés: `ALLOW\_REPLACE\_ID` és `ALLOW\_DELETE\_ID` = a forrás azonos�
 Sorrend: írástiltás → mentés → helyi próbavisszaállítás → törlés → új példány → visszaállítás → átállás és ellenőrzés → feloldás.
 Megszakadás után ugyanaz a `run`/`replace` parancs a `state.json` alapján folytatja; hibánál az írástiltás megmarad.
 Mentés: JSON (időpont, forrás, ellenőrzőösszeg, sorok) a `backups/` mappában. Napló: `maintenance.log`.
-A cserepróba naplója: *a valódi futás után ide*.
+
 
 ## Tervezési döntések
 
@@ -57,6 +57,6 @@ A cserepróba naplója: *a valódi futás után ide*.
 
 ## CI hibajavítás
 
-Sikertelen futás: *link* · Javított futás: *link*
-Tünet: `test\_reorder\_quantity` elbukik. Ok: a `logic.py`-ban szándékosan `- min\_stock`. Javítás: `+ min\_stock`. Eredmény: *a futás után*.
+
+Tünet: `test\_reorder\_quantity` elbukik. Ok: a `logic.py`-ban szándékosan `- min\_stock`. Javítás: `+ min\_stock`.
 
